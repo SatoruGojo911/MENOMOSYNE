@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local MNEMOSYNE Data & Backups (privacy-first: never commit personal archive data)
+backend/data/
+.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# macOS
+.DS_Store

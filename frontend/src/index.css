@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #f7f4ed;
+  --bg-surface: #fffdf8;
+  --bg-elevated: #efeae0;
+  --border-soft: #dfd8c8;
+  --text-primary: #141b29;
+  --text-secondary: #4e596e;
+  --text-muted: #7a8396;
+  --accent-gold: #9d7a36;
+  --accent-gold-soft: rgba(157, 122, 54, 0.12);
+  --accent-lavender: #6d5fb4;
+  --accent-lavender-soft: rgba(109, 95, 180, 0.12);
+  --grid-line: rgba(20, 27, 41, 0.045);
+}
+
+html.dark {
+  --bg-primary: #1e1e1e;
+  --bg-surface: #252526;
+  --bg-elevated: #2d2d2e;
+  --border-soft: #38383a;
+  --text-primary: #f3efe6;
+  --text-secondary: #c4c4c7;
+  --text-muted: #8a8a8f;
+  --accent-gold: #c6a15b;
+  --accent-gold-soft: rgba(198, 161, 91, 0.14);
+  --accent-lavender: #a599e9;
+  --accent-lavender-soft: rgba(165, 153, 233, 0.14);
+  --grid-line: rgba(255, 255, 255, 0.045);
+}
+
+body {
+  background-color: var(--bg-primary);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--text-primary);
+  font-family: 'IBM Plex Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-serif-display {
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-soft);
+  border-radius: 9999px;
+}
+
+/* Markdown prose styling */
+.prose-mnemosyne h1,
+.prose-mnemosyne h2,
+.prose-mnemosyne h3 {
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+  color: var(--text-primary);
+}
+.prose-mnemosyne p {
+  margin-bottom: 0.65em;
+  line-height: 1.65;
+}
+.prose-mnemosyne ul,
+.prose-mnemosyne ol {
+  padding-left: 1.4em;
+  margin-bottom: 0.7em;
+}
+.prose-mnemosyne ul {
+  list-style-type: disc;
+}
+.prose-mnemosyne ol {
+  list-style-type: decimal;
+}
+.prose-mnemosyne code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+  background-color: var(--bg-elevated);
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+}
+.prose-mnemosyne pre {
+  background-color: #161616;
+  color: #e6edf3;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.75em 0;
+  border: 1px solid var(--border-soft);
+}
+.prose-mnemosyne pre code {
+  background: transparent;
+  padding: 0;
+}
+.prose-mnemosyne blockquote {
+  border-left: 3px solid var(--accent-gold);
+  padding-left: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0.6em 0;
+}
